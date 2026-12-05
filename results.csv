@@ -1,0 +1,4 @@
+Run,Change,TestAcc,Params,Epochs,TimeSec
+Run 1,Paper CNN-3-128 (baseline),92.46,665994,20,783
+Run 2,"+ augmentation (flip, shift)",91.86,665994,20,896
+Run 3,+ BatchNorm + LR schedule,91.82,667338,20,1365
